@@ -1,4 +1,4 @@
-# vault-mcp
+﻿# vault-mcp
 
 Let Claude read, search and write your Markdown notes. Works with Obsidian vaults or any plain folder of `.md` files.
 
@@ -19,7 +19,7 @@ Safety by design: every path is checked so it cannot leave the vault folder, and
 Requires Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/<your-user>/vault-mcp.git
+git clone https://github.com/pr0mptK1ng/vault-mcp.git
 cd vault-mcp
 pip install -e ".[dev]"
 ```
@@ -60,3 +60,4 @@ Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) fi
 ## License
 
 [MIT](LICENSE)
+
