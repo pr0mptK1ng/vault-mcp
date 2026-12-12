@@ -6,6 +6,8 @@ Let Claude read, search and write your Markdown notes. Works with Obsidian vault
 
 Most Obsidian MCP servers need a community plugin running inside Obsidian. ault-mcp reads the folder directly, so it works with a plain Markdown folder and with an Obsidian vault, with nothing extra to install.
 
+![Demo generated from real vault calls](docs/demo.gif)
+
 ## Features
 
 - **`list_notes`**: list every note in the vault.
@@ -57,10 +59,11 @@ The core logic lives in `src/vault_mcp/vault.py` and has no MCP dependency, so t
 
 ## Contributing
 
-Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Security problems: see [SECURITY.md](SECURITY.md). Changes: see [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
 [MIT](LICENSE)
+
 
 
