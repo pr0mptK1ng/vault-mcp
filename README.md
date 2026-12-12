@@ -2,7 +2,9 @@
 
 Let Claude read, search and write your Markdown notes. Works with Obsidian vaults or any plain folder of `.md` files.
 
-<!-- Demo: add a GIF here showing Claude searching and creating a note -->
+## Why this one
+
+Most Obsidian MCP servers need a community plugin running inside Obsidian. ault-mcp reads the folder directly, so it works with a plain Markdown folder and with an Obsidian vault, with nothing extra to install.
 
 ## Features
 
@@ -60,4 +62,5 @@ Issues and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) fi
 ## License
 
 [MIT](LICENSE)
+
 
